@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,14 +8,13 @@
     <title>Sports Quiz</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="index.css">
-<script src="index.js" defer></script>
+    <script src="index.js" defer></script>
 </head>
 
 <body>
 
     <div class="container-fluid">
 
-        <!-- Header -->
         <header class="row">
             <div class="col-12">
                 <h1>Sports Quiz</h1>
@@ -24,181 +22,43 @@
             </div>
         </header>
 
-
-        <!-- Sidebar and Main Content -->
         <div class="row">
-
-            <!-- Navigation Sidebar -->
             <nav id="sidebar" class="col-md-3">
                 <a href="index.html">Home</a>
-                <a href="quiz.html">Quiz</a>
-                <a href="about.html">About</a>
+                <a href="#quiz">Quiz</a>
+                <a href="#about">About</a>
             </nav>
 
-
-            <!-- Main Quiz Content -->
-            <main class="col-md-9">
-
+            <main class="col-md-9" id="quiz">
                 <h2>Quiz Questions</h2>
-                <p>Answer all 10 questions below.</p>
-                <!-- Quiz Timer -->
-<div id="timer">
-    Time Remaining: <span id="time">10:00</span>
-</div>
+                <p>Answer all 10 questions below. You have 10 minutes to complete the quiz.</p>
+
+                <div id="timer" aria-live="polite">
+                    Time Remaining: <span id="time">10:00</span>
+                </div>
+
+                <p id="quiz-message" role="status" aria-live="polite"></p>
 
                 <form id="quiz-form">
-
-                    <!-- Question 1 -->
-                    <div class="question">
-                        <h3>Question 1</h3>
-                         <img src="q1image.png">
-                        <p>Which basketball player is known as "King James"?</p>
-
-                        <input type="radio" name="q1" value="a" class="answer"> Michael Jordan
-                        <input type="radio" name="q1" value="b" class="answer"> LeBron James
-                        <input type="radio" name="q1" value="c" class="answer"> Kobe Bryant
-                        <input type="radio" name="q1" value="d" class="answer"> Stephen Curry
-                    </div>
-
-
-                    <!-- Question 2 -->
-                    <div class="question">
-                        <h3>Question 2</h3>
-                        <img src="q2image.png">
-                        <p>Which NBA team did Michael Jordan play for during most of his career?
-</p>
-
-                        <input type="radio" name="q2" value="a" class="answer"> Los Angeles Lakers
-                        <input type="radio" name="q2" value="b" class="answer"> Boston Celtics
-                        <input type="radio" name="q2" value="c" class="answer"> Chicago Bulls
-                        <input type="radio" name="q2" value="d" class="answer"> Miami Heat
-                    </div>
-
-
-                    <!-- Question 3 -->
-                    <div class="question">
-                        <h3>Question 3</h3>
-                        <img src="q3image.png">
-                        <p>Which basketball player was nicknamed "Black Mamba"?.</p>
-
-                        <input type="radio" name="q3" value="a" class="answer"> Kobe Bryant
-                        <input type="radio" name="q3" value="b" class="answer"> Shaquille O'Neal
-                        <input type="radio" name="q3" value="c" class="answer"> Kevin Durant
-                        <input type="radio" name="q3" value="d" class="answer"> Allen Iverson
-                    </div>
-
-
-                    <!-- Question 4 -->
-                    <div class="question">
-                        <h3>Question 4</h3>
-                        <img src="q4image.png">
-                        <p>Which team won the first Super Bowl?</p>
-
-                        <input type="radio" name="q4" value="a" class="answer"> Dallas Cowboys
-                        <input type="radio" name="q4" value="b" class="answer"> Green Bay Packers
-                        <input type="radio" name="q4" value="c" class="answer"> New England Patriots
-                        <input type="radio" name="q4" value="d" class="answer"> Kansas City Chiefs
-                    </div>
-
-
-                    <!-- Question 5 -->
-                    <div class="question">
-                        <h3>Question 5</h3>
-                        <img src="q5image.png">
-                        <p> What trophy is awarded to the winner of the Super Bowl?</p>
-
-                        <input type="radio" name="q5" value="a" class="answer"> Stanley Cup
-                        <input type="radio" name="q5" value="b" class="answer"> World Cup
-                        <input type="radio" name="q5" value="c" class="answer"> Vince Lombardi Trophy
-                        <input type="radio" name="q5" value="d" class="answer"> Larry O'Brien Trophy
-                    </div>
-
-
-                    <!-- Question 6 -->
-                    <div class="question">
-                        <h3>Question 6</h3>
-                        <img src="q6image.png">
-                        <p>Which NFL team is known as "America's Team"?</p>
-
-                        <input type="radio" name="q6" value="a" class="answer"> Dallas Cowboys
-                        <input type="radio" name="q6" value="b" class="answer"> San Francisco 49ers
-                        <input type="radio" name="q6" value="c" class="answer"> Pittsburgh Steelers
-                        <input type="radio" name="q6" value="d" class="answer"> Green Bay Packers
-                    </div>
-
-
-                    <!-- Question 7 -->
-                    <div class="question">
-                        <h3>Question 7</h3>
-                        <img src="q7image.png">
-                        <p>How many championships did Michael Jordan win with the Chicago Bulls?</p>
-
-                        <input type="radio" name="q7" value="a" class="answer"> 3
-                        <input type="radio" name="q7" value="b" class="answer"> 5
-                        <input type="radio" name="q7" value="c" class="answer"> 6
-                        <input type="radio" name="q7" value="d" class="answer"> 7
-                    </div>
-
-
-                    <!-- Question 8 -->
-                    <div class="question">
-                        <h3>Question 8</h3>
-                        <img src="q8image.png">
-                        <p>Who is the most decorated olympian of all time??</p>
-
-                        <input type="radio" name="q8" value="a" class="answer"> Bill Russell
-                        <input type="radio" name="q8" value="b" class="answer"> Michael Phelps
-                        <input type="radio" name="q8" value="c" class="answer"> Simone Biles
-                        <input type="radio" name="q8" value="d" class="answer"> Usain Bolt
-                    </div>
-
-
-                    <!-- Question 9 -->
-                    <div class="question">
-                        <h3>Question 9</h3>
-                        <img src="q9image.png">
-                        <p>Which NBA team did Kobe Bryant play for his entire career?</p>
-
-                        <input type="radio" name="q9" value="a" class="answer"> Chicago Bulls
-                        <input type="radio" name="q9" value="b" class="answer"> Miami Heat
-                        <input type="radio" name="q9" value="c" class="answer"> Boston Celtics
-                        <input type="radio" name="q9" value="d" class="answer"> Los Angeles Lakers
-                    </div>
-
-
-                    <!-- Question 10 -->
-                    <div class="question">
-                        <h3>Question 10</h3>
-                        <img src="q10image.png">
-                        <p>Which football team won the super bowl in 2026?</p>
-
-                        <input type="radio" name="q10" value="a" class="answer"> Green Bay Packers
-                        <input type="radio" name="q10" value="b" class="answer"> Dallas Cowboys
-                        <input type="radio" name="q10" value="c" class="answer"> Seattle Seahawks
-                        <input type="radio" name="q10" value="d" class="answer"> New York Giants
-                    </div>
-
-
-                    <!-- Submit Button -->
-                    <button type="submit" id="submit-btn">Submit Quiz</button>
-
+                    <div id="questions-container"></div>
+                    <button type="submit" id="submit-btn" disabled>Submit Quiz</button>
                 </form>
 
-
-                <!-- Score Display -->
-                <section id="results">
+                <section id="results" aria-live="polite" hidden>
                     <h2>Quiz Results</h2>
                     <p id="score">Your score will appear here.</p>
-                       <button type="button" id="retake-btn">Retake Quiz</button>
-
+                    <p id="submission-message"></p>
+                    <div id="answer-review"></div>
+                    <button type="button" id="retake-btn">Retake Quiz</button>
                 </section>
 
+                <section id="about">
+                    <h2>About This Quiz</h2>
+                    <p>This quiz contains ten questions about basketball, football, and Olympic sports.</p>
+                </section>
             </main>
-
         </div>
 
-
-        <!-- Footer -->
         <footer class="row">
             <div class="col-12">
                 <p>2026 Online Quiz Project</p>
@@ -209,5 +69,3 @@
 
 </body>
 </html>
-
-
