@@ -35,15 +35,15 @@ const timerDisplay = document.getElementById("time");
 
 const countdown = setInterval(function() {
 
+    timeLeft--;
+
     let minutes = Math.floor(timeLeft / 60);
     let seconds = timeLeft % 60;
 
     timerDisplay.textContent =
         minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
 
-    timeLeft--;
-
-    if (timeLeft < 0) {
+    if (timeLeft === 0) {
         clearInterval(countdown);
         alert("Time is up!");
         quizForm.requestSubmit();
