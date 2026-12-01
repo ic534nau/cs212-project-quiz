@@ -29,3 +29,9 @@ async function loadQuestionBank() {
 // Initialize bank
 loadQuestionBank();
 
+// Retake Quiz
+retakeButton.addEventListener("click", function() {
+    quizForm.reset();
+    scoreDisplay.textContent = "Your score will appear here.";
+    resultsSection.style.display = "none";
+});
