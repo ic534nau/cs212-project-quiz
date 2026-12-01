@@ -28,7 +28,28 @@ async function loadQuestionBank() {
 
 // Initialize bank
 loadQuestionBank();
+// Quiz Timer
+let timeLeft = 600; // 10 minutes
 
+const timerDisplay = document.getElementById("time");
+
+const countdown = setInterval(function() {
+
+    let minutes = Math.floor(timeLeft / 60);
+    let seconds = timeLeft % 60;
+
+    timerDisplay.textContent =
+        minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+
+    timeLeft--;
+
+    if (timeLeft < 0) {
+        clearInterval(countdown);
+        alert("Time is up!");
+        quizForm.requestSubmit();
+    }
+
+}, 1000);
 // Retake Quiz
 retakeButton.addEventListener("click", function() {
     quizForm.reset();
