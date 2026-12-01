@@ -108,4 +108,6 @@ footer p {
         padding: 20px 15px;
     }
 }
-
+#results {
+    display: none;
+}
