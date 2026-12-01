@@ -1,1 +1,242 @@
-
+[
+    {
+        "id": "q1",
+        "question": "Which basketball player is known as \"King James\"?",
+        "image": "q1image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "Michael Jordan"
+            },
+            {
+                "value": "b",
+                "text": "LeBron James"
+            },
+            {
+                "value": "c",
+                "text": "Kobe Bryant"
+            },
+            {
+                "value": "d",
+                "text": "Stephen Curry"
+            }
+        ],
+        "correctAnswer": "b"
+    },
+    {
+        "id": "q2",
+        "question": "Which NBA team did Michael Jordan play for during most of his career?",
+        "image": "q2image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "Los Angeles Lakers"
+            },
+            {
+                "value": "b",
+                "text": "Boston Celtics"
+            },
+            {
+                "value": "c",
+                "text": "Chicago Bulls"
+            },
+            {
+                "value": "d",
+                "text": "Miami Heat"
+            }
+        ],
+        "correctAnswer": "c"
+    },
+    {
+        "id": "q3",
+        "question": "Which basketball player was nicknamed \"Black Mamba\"?",
+        "image": "q3image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "Kobe Bryant"
+            },
+            {
+                "value": "b",
+                "text": "Shaquille O'Neal"
+            },
+            {
+                "value": "c",
+                "text": "Kevin Durant"
+            },
+            {
+                "value": "d",
+                "text": "Allen Iverson"
+            }
+        ],
+        "correctAnswer": "a"
+    },
+    {
+        "id": "q4",
+        "question": "Which team won the first Super Bowl?",
+        "image": "q4image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "Dallas Cowboys"
+            },
+            {
+                "value": "b",
+                "text": "Green Bay Packers"
+            },
+            {
+                "value": "c",
+                "text": "New England Patriots"
+            },
+            {
+                "value": "d",
+                "text": "Kansas City Chiefs"
+            }
+        ],
+        "correctAnswer": "b"
+    },
+    {
+        "id": "q5",
+        "question": "What trophy is awarded to the winner of the Super Bowl?",
+        "image": "q5image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "Stanley Cup"
+            },
+            {
+                "value": "b",
+                "text": "World Cup"
+            },
+            {
+                "value": "c",
+                "text": "Vince Lombardi Trophy"
+            },
+            {
+                "value": "d",
+                "text": "Larry O'Brien Trophy"
+            }
+        ],
+        "correctAnswer": "c"
+    },
+    {
+        "id": "q6",
+        "question": "Which NFL team is known as \"America's Team\"?",
+        "image": "q6image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "Dallas Cowboys"
+            },
+            {
+                "value": "b",
+                "text": "San Francisco 49ers"
+            },
+            {
+                "value": "c",
+                "text": "Pittsburgh Steelers"
+            },
+            {
+                "value": "d",
+                "text": "Green Bay Packers"
+            }
+        ],
+        "correctAnswer": "a"
+    },
+    {
+        "id": "q7",
+        "question": "How many championships did Michael Jordan win with the Chicago Bulls?",
+        "image": "q7image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "3"
+            },
+            {
+                "value": "b",
+                "text": "5"
+            },
+            {
+                "value": "c",
+                "text": "6"
+            },
+            {
+                "value": "d",
+                "text": "7"
+            }
+        ],
+        "correctAnswer": "c"
+    },
+    {
+        "id": "q8",
+        "question": "Who is the most decorated Olympian of all time?",
+        "image": "q8image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "Bill Russell"
+            },
+            {
+                "value": "b",
+                "text": "Michael Phelps"
+            },
+            {
+                "value": "c",
+                "text": "Simone Biles"
+            },
+            {
+                "value": "d",
+                "text": "Usain Bolt"
+            }
+        ],
+        "correctAnswer": "b"
+    },
+    {
+        "id": "q9",
+        "question": "Which NBA team did Kobe Bryant play for his entire career?",
+        "image": "q9image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "Chicago Bulls"
+            },
+            {
+                "value": "b",
+                "text": "Miami Heat"
+            },
+            {
+                "value": "c",
+                "text": "Boston Celtics"
+            },
+            {
+                "value": "d",
+                "text": "Los Angeles Lakers"
+            }
+        ],
+        "correctAnswer": "d"
+    },
+    {
+        "id": "q10",
+        "question": "Which football team won the Super Bowl in 2026?",
+        "image": "q10image.png",
+        "choices": [
+            {
+                "value": "a",
+                "text": "Green Bay Packers"
+            },
+            {
+                "value": "b",
+                "text": "Dallas Cowboys"
+            },
+            {
+                "value": "c",
+                "text": "Seattle Seahawks"
+            },
+            {
+                "value": "d",
+                "text": "New York Giants"
+            }
+        ],
+        "correctAnswer": "c"
+    }
+]
